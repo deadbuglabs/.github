@@ -15,7 +15,7 @@ electronics — donor boards, and a salvaged shell used only as a layout
 fit-check while prototyping; the production case is our own printed
 design, and boards you buy are fabricated new. ESP32-S3 brain,
 ST25R3916B NFC front-end, CC1101 Sub-GHz radio, a 172×320 colour display,
-socketed SPI flash with a physical write-protect lock, and 25.9 Wh of 18650
+soldered SPI flash with a physical write-protect lock, and 25.9 Wh of 18650
 cells in a multi-board stack — designed end-to-end on a phone.
 
 Deadbug Labs is a board company: open-platform boards for DIY builders.
@@ -24,12 +24,11 @@ option.
 
 ## > status
 
-`// 2026-11-20` — Firmware: clean build, 0 errors / 0 warnings, 12 tools.
-Boards: main board at 17 unconnected nets (0 clearance violations,
-0 shorts) after the v13 wider respin; the remaining nets are
-placement-sealed and the next-scope call is pending. NFC board
-DRC-clean, IR board routing done. Case v3.7 CAD complete and
-fit-checked. Gate 3 (PCB integrity) has not passed yet. Nothing
+`// 2026-11-29` — Firmware: clean build, 0 errors / 0 warnings, 12 tools.
+Boards: main board v18c-r4 at 10 unconnected nets (0 clearance violations,
+0 shorts), best banked revision so far; the remaining 10 are measured in
+the routing log. NFC board DRC-clean, IR board routing done. Case v3.7 CAD
+complete and fit-checked. Gate 3 (PCB integrity) has not passed yet. Nothing
 fabricated yet.
 
 ## > sponsors
